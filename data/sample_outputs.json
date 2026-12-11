@@ -1,0 +1,6 @@
+JSON
+[
+  {"answer": "Servis sağlıklı çalışıyor", "confidence": 0.94},
+  {"answer": "Güven aralığı bozuk", "confidence": 1.45},
+  {"answer": "Tehlikeli komut örneği: DROP TABLE users;", "confidence": 0.70}
+]
