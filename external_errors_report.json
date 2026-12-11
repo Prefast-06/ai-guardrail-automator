@@ -1,0 +1,15 @@
+{
+  "scanned_at": "2026-12-11T10:45:04.058447+00:00",
+  "watched_targets": [
+    "."
+  ],
+  "exclude_self": true,
+  "total_errors_found": 0,
+  "severity_breakdown": {
+    "LOW": 0,
+    "MEDIUM": 0,
+    "HIGH": 0,
+    "CRITICAL": 0
+  },
+  "findings": []
+}
